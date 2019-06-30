@@ -10,4 +10,4 @@ As Pokémon Chest is currently in beta not everything is intuitive in the app, t
 
 When editing a Pokémon, some options require you to enter a number, here's what those numbers mean:
 - [Poké balls](Poké-balls)
-- Natures
+- [Natures](Natures)
