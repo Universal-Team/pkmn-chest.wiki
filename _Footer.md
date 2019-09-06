@@ -1,1 +1,1 @@
-Pokémon Chest, a Pokémon bank for the Nintendo DS(i)
+> Pokémon Chest, a Pokémon bank for the Nintendo DS(i)
