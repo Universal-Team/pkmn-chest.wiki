@@ -1,4 +1,4 @@
 General
 ---
-[Home](home)
-[Getting Started](getting_started)
+[Home](home)<br>
+[Getting Started](getting-started)
