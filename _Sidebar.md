@@ -6,4 +6,4 @@
 
 ## Features
 - [Storage](storage)
-- [Editing](Editing)
+- [Editing](editing)
