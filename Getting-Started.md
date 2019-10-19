@@ -6,6 +6,9 @@ To use pkmn-chest you either need a DSi with Custom Firmware, 3DS with Custom Fi
 3. Launch pkmn-chest, if it launches successfully, you're done!
 4. If it instead shows a `nitroFSInit() Failed!` error, either use [TWiLight Menu++](https://github.com/DS-Homebrew/TWiLightMenu/releases) or [HBMenu](https://github.com/devkitPro/nds-hb-menu/releases/) (something that supports argv) or place a copy `pkmn-chest.nds` in `sd:/_nds/pkmn-chest/pkmn-chest.nds` (make sure to update this when updating pkmn-chest incase any of the files stored in NitroFS were updated)
 
+### Flashcard notes:
+- The Wood kernel doesn't seem to like pkmn-chest, please use [TWiLight Menu++](https://github.com/DS-Homebrew/TWiLightMenu/releases) or [HBMenu](https://github.com/devkitPro/nds-hb-menu/releases/) instead for launching pkmn-chest
+
 ## `.cia` (3DS home menu install)
 *Note: You should check out Flagbrew's [PKSM](https://github.com/FlagBrew/PKSM) if you would prefer a 3DS mode Pokémon manager with support for 3DS Pokémon games.*
 
