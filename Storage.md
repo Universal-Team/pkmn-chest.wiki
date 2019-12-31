@@ -1,6 +1,8 @@
 In Pokémon Chest you have 50 boxes in the Chest to store Pokémon by default (this can be changed to any amount up to 500) and you can change chests from the Options menu if you need more.
 
-![Box](https://raw.githubusercontent.com/Universal-Team/universal-team.github.io/master/assets/images/pkmn-chest/box.png)
+![Box 1](https://raw.githubusercontent.com/Universal-Team/universal-team.github.io/master/images/pkmn-chest/box-1.png)
+
+![Box 2](https://raw.githubusercontent.com/Universal-Team/universal-team.github.io/master/images/pkmn-chest/box-2.png)
 
 You can store any Pokémon from generation 4 and 5 games in the chest and transfer them back (provided they were in the game you're transferring to).
 
