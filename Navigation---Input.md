@@ -2,7 +2,9 @@
 - See [Loading a save](loading-a-save)
 
 ## Box
-![Box](https://raw.githubusercontent.com/Universal-Team/universal-team.github.io/master/assets/images/pkmn-chest/box.png)
+![Box 1](https://raw.githubusercontent.com/Universal-Team/universal-team.github.io/master/images/pkmn-chest/box-1.png)
+
+![Box 2](https://raw.githubusercontent.com/Universal-Team/universal-team.github.io/master/images/pkmn-chest/box-2.png)
 
 Keys you can press while on the box screen:
 - `A`: Select, action depends on cursor mode
