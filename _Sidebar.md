@@ -9,5 +9,6 @@
 - [Editing](editing)
 
 ## Theming
-
-- [Themes](themes)
+- [Getting started](getting-started-themes)
+- [Theme folder](theme-folder)
+- [theme.json](theme.json)
