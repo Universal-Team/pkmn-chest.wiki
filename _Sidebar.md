@@ -7,3 +7,7 @@
 ## Features
 - [Storage](storage)
 - [Editing](editing)
+
+## Theming
+
+- [Themes](themes)
