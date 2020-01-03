@@ -116,7 +116,8 @@ In a theme you have:
 ## theme.json
 In a `theme.json` you have the colors that are used for text and some solid color draws
 
-*(Note that the colors are **strings**, not numbers, this is so they can be in hex, though decimal number strings will parse correctly too)*
+- The colors are **strings**, not numbers, this is so they can be in hex, though decimal number strings will parse correctly too
+- The colors are in ABGR15, you can convert from HTML style colors on [this site](http://www.conradshome.com/html2bgr15/)
 ```json
 {
 	"CLEAR": "0",
