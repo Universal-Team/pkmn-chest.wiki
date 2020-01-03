@@ -1,4 +1,6 @@
 - All themes go in a folder in `sd:/_nds/pkmn-chest/themes/`
+- The default image will be used for any not in the theme 
+
 In a theme folder you have:
 ```
 │   theme.json
