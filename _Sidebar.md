@@ -12,3 +12,4 @@
 - [Getting started](getting-started-(themes))
 - [Theme folder](theme-folder)
 - [theme.json](theme.json)
+- [Editing graphics](editing-graphics)
