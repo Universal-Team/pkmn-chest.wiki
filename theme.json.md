@@ -2,6 +2,7 @@ In a `theme.json` you have the colors that are used for text and some solid colo
 
 - The colors are **strings**, not numbers, this is so they can be in hex, though decimal number strings will parse correctly too
 - The colors are in ABGR15, you can convert from HTML style colors on [this site](http://www.conradshome.com/html2bgr15/)
+- The colors are in the order they are in the palette, so the groups of 4 with each CLEAR are a font palette's worth
 
 Example:
 ```json
