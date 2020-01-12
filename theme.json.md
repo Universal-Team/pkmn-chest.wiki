@@ -6,17 +6,20 @@ In a `theme.json` you have the colors that are used for text and some solid colo
 Example:
 ```json
 {
-	"CLEAR": "0",
-	"WHITE": "0xFBDE",
-	"DARKISH_GRAY": "0xBDEF",
-	"BLACK": "0x8C63",
-	"GRAY": "0xCA52",
-	"RED": "0x801E",
-	"DARK_RED": "0x800F",
-	"BLUE": "0xF800",
-	"DARK_BLUE": "0xBC00",
-	"LIGHT_GRAY": "0xE739",
-	"DARK_GRAY": "0x98C6",
-	"DARKER_GRAY": "0x94A5",
-	"DARKERER_GRAY": "0x8842"
+    "CLEAR": "0",
+    "WHITE": "0xFBDE",
+    "DARKISH_GRAY": "0xBDEF",
+    "LIGHT_GRAY": "0xE739",
+    "CLEAR2": "0",
+    "BLACK": "0x8C63",
+    "GRAY": "0xCA52",
+    "DARK_GRAY": "0x98C6",
+    "CLEAR3": "0",
+    "RED": "0x801E",
+    "DARK_RED": "0x800F",
+    "DARKER_GRAY": "0x94A5",
+    "CLEAR4": "0",
+    "BLUE": "0xF800",
+    "DARK_BLUE": "0xBC00",
+    "DARKERER_GRAY": "0x8842"
 }
