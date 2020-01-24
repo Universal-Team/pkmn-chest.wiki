@@ -13,3 +13,4 @@
 - [Theme folder](theme-folder)
 - [theme.json](theme.json)
 - [Editing graphics](editing-graphics)
+- [Custom music](custom-music)
