@@ -4,6 +4,7 @@
 In a theme folder you have:
 ```
 │   theme.json
+│   sound.msl
 │
 └───graphics
     │   arrowBlue.gfx
