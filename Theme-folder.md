@@ -10,7 +10,6 @@ In a theme folder you have:
     │   arrowBlue.gfx
     │   arrowRed.gfx
     │   arrowYellow.gfx
-    │   ballSheet.gfx
     │   boxBgTop.gfx
     │   boxButton.gfx
     │   font.nftr
@@ -29,6 +28,34 @@ In a theme folder you have:
     │   search.gfx
     │   shiny.gfx
     │
+    ├───ball
+    │       0.gfx
+    │       1.gfx
+    │       2.gfx
+    │       3.gfx
+    │       4.gfx
+    │       5.gfx
+    │       6.gfx
+    │       7.gfx
+    │       8.gfx
+    │       9.gfx
+    │       10.gfx
+    │       11.gfx
+    │       12.gfx
+    │       13.gfx
+    │       14.gfx
+    │       15.gfx
+    │       16.gfx
+    │       17.gfx
+    │       18.gfx
+    │       19.gfx
+    │       20.gfx
+    │       21.gfx
+    │       22.gfx
+    │       23.gfx
+    │       24.gfx
+    │       25.gfx
+    │
     └───box
         │   chest.gfx
         │
@@ -45,6 +72,14 @@ In a theme folder you have:
         ├───bw
         │       0.gfx
         │       1.gfx
+        │       2.gfx
+        │       3.gfx
+        │       4.gfx
+        │       5.gfx
+        │       6.gfx
+        │       7.gfx
+        │       8.gfx
+        │       9.gfx
         │       10.gfx
         │       11.gfx
         │       12.gfx
@@ -55,22 +90,22 @@ In a theme folder you have:
         │       17.gfx
         │       18.gfx
         │       19.gfx
-        │       2.gfx
         │       20.gfx
         │       21.gfx
         │       22.gfx
         │       23.gfx
-        │       3.gfx
-        │       4.gfx
-        │       5.gfx
-        │       6.gfx
-        │       7.gfx
-        │       8.gfx
-        │       9.gfx
         │
         ├───dp
         │       0.gfx
         │       1.gfx
+        │       2.gfx
+        │       3.gfx
+        │       4.gfx
+        │       5.gfx
+        │       6.gfx
+        │       7.gfx
+        │       8.gfx
+        │       9.gfx
         │       10.gfx
         │       11.gfx
         │       12.gfx
@@ -81,11 +116,15 @@ In a theme folder you have:
         │       17.gfx
         │       18.gfx
         │       19.gfx
-        │       2.gfx
         │       20.gfx
         │       21.gfx
         │       22.gfx
         │       23.gfx
+        │
+        ├───e
+        │       0.gfx
+        │       1.gfx
+        │       2.gfx
         │       3.gfx
         │       4.gfx
         │       5.gfx
@@ -93,6 +132,18 @@ In a theme folder you have:
         │       7.gfx
         │       8.gfx
         │       9.gfx
+        │       10.gfx
+        │       11.gfx
+        │       12.gfx
+        │       13.gfx
+        │       14.gfx
+        │       15.gfx
+        │
+        ├───frlg
+        │       12.gfx
+        │       13.gfx
+        │       14.gfx
+        │       15.gfx
         │
         ├───hgss
         │       16.gfx
@@ -104,13 +155,31 @@ In a theme folder you have:
         │       22.gfx
         │       23.gfx
         │
-        └───pt
-                16.gfx
-                17.gfx
-                18.gfx
-                19.gfx
-                20.gfx
-                21.gfx
-                22.gfx
-                23.gfx
+        ├───pt
+        │       16.gfx
+        │       17.gfx
+        │       18.gfx
+        │       19.gfx
+        │       20.gfx
+        │       21.gfx
+        │       22.gfx
+        │       23.gfx
+        │
+        └───rs
+                0.gfx
+                1.gfx
+                2.gfx
+                3.gfx
+                4.gfx
+                5.gfx
+                6.gfx
+                7.gfx
+                8.gfx
+                9.gfx
+                10.gfx
+                11.gfx
+                12.gfx
+                13.gfx
+                14.gfx
+                15.gfx
 ```
