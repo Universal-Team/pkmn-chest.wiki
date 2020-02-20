@@ -10,9 +10,10 @@ Editing graphics:
   - On Windows installing Ubuntu for the Windows Subsystem for Linux comes with this, I'm not sure if its possible to run compile my `bmp2ds` conversion tool on windows native
 
 Editing music / SFX:
-- mmutil (maxmod util, you can install this from devkitPro's pacman, see [custom music](custom-music) page for more info.
+- mmutil (maxmod util)
 
 ### Basic steps:
 1. First you'll need to create a folder for your theme in `sd:/_nds/pkmn-chest/themes/`, for more info on what goes where in the theme folder see [the Theme folder page](theme-folder).
 2. In that folder you'll need a [theme.json](theme.json) if you want to edit any of the text or solid color draw colors.
-3. If you want to change any graphics see the [Editing graphics page](editing-graphics).
+3. If you want to change any graphics see the [Editing graphics](editing-graphics) page.
+4. If you want to add custom music or sound effects, see the [custom music](custom-music) page.
