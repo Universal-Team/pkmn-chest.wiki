@@ -8,4 +8,4 @@ You can store any Pokémon from generation 4 and 5 games in the chest and transf
 
 You can do various things to Pokémon in the boxes including: moving, copying, releasing, dumping, and injecting.
 
-Using `Select` you can change the cursor mode (explained [here](navigation---input#box))
+Using <kbd>Select</kbd> you can change the cursor mode (explained [here](navigation---input#box))
