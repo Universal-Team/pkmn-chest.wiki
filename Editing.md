@@ -14,12 +14,12 @@ From the summary you can get to several sub menus:
 
 - The Moves, Stats, and Origin buttons will all take you to their sub menus too
 
-- In some menus, such as changing a move, you can click on the magnifying glass or press `Y` to search
+- In some menus, such as changing a move, you can click on the magnifying glass or press <kbd>Y</kbd> to search
 
 ![Moves](https://raw.githubusercontent.com/Universal-Team/universal-team.github.io/master/images/pkmn-chest/moves.png)
 
 ## Trainer
-Your trainer's info can be edited by clicking on your name on the X Menu
+Your trainer's info can be edited by clicking on your name on the X menu
 - Everything except badge count can be edited
   - When editing the play time it will as for 3 values, these are Hours, Minutes, and Seconds respectively
 - *Note: If you edit your Name, Gender, TID, or SID your Pokémon will no longer obey you*
