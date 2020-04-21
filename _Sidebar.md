@@ -7,6 +7,7 @@
 **Features**
 - [Storage](storage)
 - [Editing](editing)
+- [Injecting / Dumping](injecting---dumping)
 
 **Theming**
 - [Getting started](getting-started-(themes))
