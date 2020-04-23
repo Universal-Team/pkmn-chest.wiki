@@ -22,7 +22,7 @@ In order to access the save in pkmn-chest you will need to dump it using GodMode
 5. Click on `AGBSAVE options...` then `Dump GBA VC save`
 Your save will now be in `sdmc:/gm9/out` named `################.gbavc.sav`, with the # being the title id of the inject
 
-# Injecting
+### Injecting
 Once you're done editing you'll need to inject the save back into the GBA VC game:
 1. Launch the game you want the save from (Not needed if you haven't launched a different GBA VC game since dumping)
 2. Reboot your 3DS into [GodMode9](https://github.com/d0k3/GodMode9) (Hold <kbd>START</kbd> while booting)
