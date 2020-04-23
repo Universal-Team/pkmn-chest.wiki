@@ -20,6 +20,7 @@ In order to access the save in pkmn-chest you will need to dump it using GodMode
 3. Open `[S:] SYSNAND VIRTUAL`
 4. Click on `agbsave.bin`
 5. Click on `AGBSAVE options...` then `Dump GBA VC save`
+
 Your save will now be in `sdmc:/gm9/out` named `################.gbavc.sav`, with the # being the title id of the inject
 
 ### Injecting
