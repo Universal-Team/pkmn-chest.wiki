@@ -8,6 +8,7 @@
 - [Storage](storage)
 - [Editing](editing)
 - [Injecting / Dumping](injecting---dumping)
+- [Bag editing](bag-editing)
 
 **Theming**
 - [Getting started](getting-started-(themes))
