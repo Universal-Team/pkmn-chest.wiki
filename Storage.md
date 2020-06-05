@@ -9,3 +9,8 @@ You can store any Pokémon from generation 3 through 5 games in the chest and tr
 You can do various things to Pokémon in the boxes including: moving, copying, releasing, dumping, and injecting.
 
 Using <kbd>Select</kbd> you can change the cursor mode (explained [here](navigation---input#box))
+
+## Party
+![Party](https://raw.githubusercontent.com/Universal-Team/universal-team.github.io/master/images/pkmn-chest/party.png)
+
+By clicking the `Party` button at the bottom you can bring up the party tray, when in red cursor mode the party tray will be over the box like in the image above, when in blue and yellow modes it will be moved to the side. From here you can do all the same things to party Pokémon as other boxed Pokémon and move Pokémon to/from your party.
