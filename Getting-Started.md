@@ -14,3 +14,20 @@ You can install pkmn-chest using [Universal-Updater](https://github.com/Universa
 2. Place `pkmn-chest.nds` in `sd:/_nds/pkmn-chest/pkmn-chest.nds` and `pkmn-chest.cia` somewhere on your SD where you'll be able to find it
 3. Use [FBI](https://github.com/Steveice10/FBI) to install `pkmn-chest.cia`
 4. You're done! (remember to make sure to update the `pkmn-chest.nds` file when updating pkmn-chest incase any of the files stored in NitroFS were updated)
+
+## Language
+pkmn-chest will default to your console's currently language. If you do not prefer to use that language you can change it by pressing select on the first menu that appears, then changing the language to the one you prefer. If you're not sure what the word for language is in your console's language, here's the full list for languages supported by pkmn-chest:
+- Deutsch (German): Sprache
+- English (English): Language
+- Español (Spanish): Idioma
+- Français (French): Langue
+- Bahasa Indonesia (Indonesian): Bahasa
+- Italiano (Italian): Lingua
+- Lietuvių (Lithuanian): Kalba
+- Polski (Polish): Język
+- Português (Portuguese): Idioma
+- Русский (Russian): Язык
+- 中文 (简体) (Chinese (Simplified)): 语言
+- 中文 (繁體) (Chinese (Traditional)): 語言
+- 日本語 (Japanese): 言語
+- 한국어 (Korean): 언어 (Shows as `Language` in app currently)
