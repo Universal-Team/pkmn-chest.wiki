@@ -1,5 +1,5 @@
 ## Top Menu
-When you launch pkmn-chest you will first see the top menu, from this menu you can browse to your console and/or flashcard's SD card, select your cartridge's save, or select a [favorite](#favorites) save. You can also exit the app by pressing <kbd>Start</kdb> or open the options menu by pressing <kbd>Select</kbd>.
+When you launch pkmn-chest you will first see the top menu, from this menu you can browse to your console and/or flashcard's SD card, select your cartridge's save, or select a [favorite](#favorites) save. You can also exit the app by pressing <kbd>Start</kbd> or open the options menu by pressing <kbd>Select</kbd>.
 
 ## File browse
 If you select your SD card, then you will be brought to a file browser. From here you can find and select a save to load. You can add any folder or valid save to your favorites on the top menu by pressing <kbd>Y</kbd> on it.
