@@ -16,7 +16,7 @@ You can install pkmn-chest using [Universal-Updater](https://github.com/Universa
 4. You're done! (remember to make sure to update the `pkmn-chest.nds` file when updating pkmn-chest incase any of the files stored in NitroFS were updated)
 
 ## Language
-pkmn-chest will default to your console's currently language. If you do not prefer to use that language you can change it by pressing select on the first menu that appears, then changing the language to the one you prefer. If you're not sure what the word for language is in your console's language, here's the full list for languages supported by pkmn-chest:
+pkmn-chest will default to your console's currently language. If you do not prefer to use that language you can change it by pressing <kbd>Select</kbd> on the first menu that appears, then changing the language to the one you prefer. If you're not sure what the word for language is in your console's language, here's the full list for languages supported by pkmn-chest:
 - Deutsch (German): Sprache
 - English (English): Language
 - Español (Spanish): Idioma
