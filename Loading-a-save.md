@@ -1,5 +1,5 @@
 ## Top Menu
-When you launch pkmn-chest you will first see the top menu, from this menu you can browse to your console and/or flashcard's SD card, select your cartridge's save, or select a [favorite](#favorites) save. You can also exit the app by pressing <kbd>Start</kbd> or open the options menu by pressing <kbd>Select</kbd>.
+When you launch pkmn-chest you will first see the top menu, from this menu you can browse to your console and/or flashcard's SD card, select your cartridge's save, or select a [favorite](#favorites) save. You can also exit the app by pressing <kbd>START</kbd> or open the options menu by pressing <kbd>SELECT</kbd>.
 
 ## File browse
 If you select your SD card, then you will be brought to a file browser. From here you can find and select a save to load. You can add any folder or valid save to your favorites on the top menu by pressing <kbd>Y</kbd> on it.
@@ -11,7 +11,7 @@ Below the SD card on the top menu is your current game cartridge, if the text is
 Below that is a list of favorite saves, you can add a save or folder to your favorites list by pressing <kbd>Y</kbd> while it is selected in the file browser and remove it with <kbd>X</kbd> in the top menu. If a favorite is in red that means the file could not be found.
 
 ## GBA Virtual Console saves
-GBA Virtual Console saves require some extra steps to access, if you want easier access to your GBA saves you can use [GBARunner2](https://github.com/Gericom/GBARunner2) (DS / DSi / 3DS) or [mGBA](https://mgba.io) (n3DS), otherwise follow the steps below.
+GBA Virtual Console saves require some extra steps to access, if you want easier access to your GBA saves you can use [GBARunner2](https://github.com/Gericom/GBARunner2) (DS / DSi / 3DS) or [mGBA](https://mgba.io) (n3DS). You can also use Flagbrew's [PKSM](https://github.com/FlagBrew/PKSM) which can easily access Virtual Console games' saves. If you still want to use VC saves with pkmn-chest, then follow the steps below:
 
 ### Dumping
 In order to access the save in pkmn-chest you will need to dump it using GodMode9:
