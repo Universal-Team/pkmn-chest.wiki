@@ -14,7 +14,7 @@ Keys you can press while on the box screen:
 - <kbd>X</kbd>: Open the X menu
 - <kbd>L</kbd> / <kbd>R</kbd>: Switch to the previous/next box
 - <kbd>D-Pad</kbd>: Move cursor
-- <kbd>Select</kbd>: Change between cursor modes
+- <kbd>SELECT</kbd>: Change between cursor modes
   - Red: Edit, copy, etc. a Pokémon
   - Blue: Move a Pokémon
   - Yellow: Move groups of Pokémon
