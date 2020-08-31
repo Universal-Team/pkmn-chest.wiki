@@ -3,6 +3,7 @@
 - [Getting Started](getting-started)
 - [Loading a save](loading-a-save)
 - [Navigation / Input](navigation---input)
+- [FAQ](faq)
 
 **Features**
 - [Storage](storage)
