@@ -15,7 +15,7 @@ Finally, to export go to `File` -> `Export` on the menu bar, in the `Name` box s
 ## Part 2: Converting to `.gfx`
 > Note: If you edit the file in place in the repo then you can run `make` in the graphics folder to convert all the images
 
-You will first need to download [bmp2ds](https://github.com/universal-team/bmp2ds/releases/latest) for your specific OS. If your OS is not listed, download the source code file and run `g++ bmp2ds.cpp -o bmp2ds` in the terminal folder
+You will first need to download [bmp2ds](https://github.com/universal-team/bmp2ds/releases/latest) for your OS. If there isn't a build for your OS, download the source code file and run `g++ bmp2ds.cpp -o bmp2ds` in the terminal
 - Note: Maybe other compilers will work, I've only used g++
 
 To convert your `.bmp`s, run `./bmp2ds in.bmp out.gfx` (replace `in` and `out` with the names of the bmp and the output you want)
