@@ -1,1 +1,1 @@
-> Pokémon Chest, a Pokémon bank for the Nintendo DS(i)
+Need help? Join our Discord: [Universal-Server](https://universal-team.net/discord)
