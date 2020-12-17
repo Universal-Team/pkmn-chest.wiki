@@ -8,7 +8,7 @@ To use pkmn-chest you either need a modded DSi, 3DS with Custom Firmware, or any
 
 ### hiyaCFW (SDNAND DSi Menu)
 To have pkmn-chest show up on your SDNAND DSi Menu when using hiyaCFW requires special steps:
-1. Download the latest [`pkmn-chest.nds`](https://github.com/Universal-Team/pkmn-chest/releases/latest/download/pkmn-chest.nds)
+1. Download the latest [`pkmn-chest.nds`](https://github.com/Universal-Team/pkmn-chest/releases/latest/download/pkmn-chest.nds) (If using a nightly, use `pkmn-chest.dsi`)
 2. Copy `pkmn-chest.nds` to `sd:/_nds/pkmn-chest/pkmn-chest.nds`
     - Make the folders if they do not exist
 3. Download [Title Manager for hiyaCFW](https://github.com/JeffRuLz/TMFH/releases/latest) and copy `tmfh.nds` to your SD card if you don't already have it
