@@ -1,4 +1,4 @@
-![Bag](https://raw.githubusercontent.com/Universal-Team/universal-team.github.io/master/images/pkmn-chest/bag.png)
+![Bag](https://raw.githubusercontent.com/Universal-Team/universal-team.net/master/images/pkmn-chest/bag.png)
 - <kbd>A</kbd> on a number (left column) lets you change how many of that item you have
 - <kbd>A</kbd> on an item name (right column) lets you change which item that is
   - Selecting the last item (`None`) lets you add items and setting an item to `None` removes it
