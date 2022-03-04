@@ -29,21 +29,23 @@ You can install pkmn-chest using [Universal-Updater](https://github.com/Universa
 4. You're done! Make sure to update `pkmn-chest.nds` too when updating pkmn-chest
 
 ## Language
-pkmn-chest will default to your console's currently language. If you don't want to use that language you can change it by pressing <kbd>SELECT</kbd> on the first menu that appears, then changing the language to the one you prefer. If you're not sure what the word for language is in your console's language, here's the full list for languages supported by pkmn-chest:
-- <span lang="id">Bahasa</span> Indonesia (Indonesian): <span lang="id">Bahasa</span>
-- <span lang="de">Deutsch</span> (German): <span lang="de">Sprache</span>
-- English (English): Language
-- <span lang="es">Español</span> (Spanish): <span lang="es">Idioma</span>
-- <span lang="fr">Français</span> (French): <span lang="fr">Langue</span>
-- <span lang="it">Italiano</span> (Italian): <span lang="it">Lingua</span>
-- <span lang="lt">Lietuvių</span> (Lithuanian): <span lang="lt">Kalba</span>
-- <span lang="hu">Magyar</span> (Hungarian): <span lang="hu">Nyelv</span>
-- <span lang="pl">Polski</span> (Polish): <span lang="pl">Język</span>
-- <span lang="pt-PT">Português</span> (Portuguese): <span lang="pt-PT">Idioma</span>
-- <span lang="ro">Română</span> (Romanian): <span lang="ro">Limbă</span>
-- <span lang="tr">Türkçe</span> (Turkish): <span lang="tr">Lisan</span>
-- <span lang="ru">Русский</span> (Russian): <span lang="ru">Язык</span>
-- <span lang="zh-CN">中文</span> (简体) (Chinese (Simplified)): <span lang="zh-CN">语言</span>
-- <span lang="zh-TW">中文</span> (繁體) (Chinese (Traditional)): <span lang="zh-TW">語言</span>
-- <span lang="ja">日本語</span> (Japanese): <span lang="ja">言語</span>
-- <span lang="ko">한국어</span> (Korean): <span lang="ko">언어</span>
+pkmn-chest will default to your console's currently language. If you don't want to use that language you can change it by pressing <kbd>SELECT</kbd> on the first menu that appears, then changing the language to the one you prefer. If you're not sure what the word for language is in your console's language, here's a table of all languages supported by pkmn-chest:
+| Language name                           | English name          | The word "language"              |
+| ----------------------------------------| --------------------- | -------------------------------- |
+| <span lang="id">Bahasa Indonesia</span> | Indonesian            | <span lang="id">Bahasa</span>    |
+| <span lang="de">Deutsch</span>          | German                | <span lang="de">Sprache</span>   |
+| English                                 | English               | Language                         |
+| <span lang="es">Español</span>          | Spanish               | <span lang="es">Idioma</span>    |
+| <span lang="fr">Français</span>         | French                | <span lang="fr">Langue</span>    |
+| <span lang="it">Italiano</span>         | Italian               | <span lang="it">Lingua</span>    |
+| <span lang="lt">Lietuvių</span>         | Lithuanian            | <span lang="lt">Kalba</span>     |
+| <span lang="hu">Magyar</span>           | Hungarian             | <span lang="hu">Nyelv</span>     |
+| <span lang="pl">Polski</span>           | Polish                | <span lang="pl">Język</span>     |
+| <span lang="pt-PT">Português</span>     | Portuguese            | <span lang="pt-PT">Idioma</span> |
+| <span lang="ro">Română</span>           | Romanian              | <span lang="ro">Limbă</span>     |
+| <span lang="tr">Türkçe</span>           | Turkish               | <span lang="tr">Lisan</span>     |
+| <span lang="ru">Русский</span>          | Russian               | <span lang="ru">Язык</span>      |
+| <span lang="zh-CN">中文 (简体)</span>       | Chinese (Simplified)  | <span lang="zh-CN">语言</span>     |
+| <span lang="zh-TW">中文 (繁體)</span>       | Chinese (Traditional) | <span lang="zh-TW">語言</span>     |
+| <span lang="ja">日本語</span>              | Japanese              | <span lang="ja">言語</span>        |
+| <span lang="ko">한국어</span>              | Korean          | <span lang="ko">언어</span>        |
